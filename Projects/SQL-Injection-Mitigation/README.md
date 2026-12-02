@@ -26,3 +26,7 @@ SQLMap successfully extracted database information and user credentials across a
 Kali Linux, bWAPP (bee-box virtual machine), MySQL and Oracle VirtualBox.
 
 All testing was conducted in a controlled educational lab environment.
+
+## Project Report
+
+[View Full SQL Injection Project Report](SQL-Injection-Project-Report.pdf)
