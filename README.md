@@ -74,10 +74,10 @@ I have completed hands-on projects in controlled virtual lab environments, cover
 
 ## 🎓 Certifications
 
-- [Cyber Security Professional – NASSCOM](Certifications/NASSCOM-Cyber-Security-Professional.pdf)
-- [Cyber Security Professional – IIFIS](Certifications/IIFIS-Cyber-Security-Professional.pdf)
-- [Cyber Security Certification Training – Skillogic](Certifications/Skillogic-Cyber-Security-Training.pdf)
-- [Cybersecurity Internship Certificate – Skillogic](Certifications/Skillogic-Internship-Certificate.pdf)
+- [Cyber Security Professional – NASSCOM](Certifications/NASSCOM%20CyberSecurity%20Professional%20certificate.pdf)
+- [Cyber Security Professional – IIFIS](Certifications/IIFIS%20Cyber%20Security%20Professional%20certificate.pdf)
+- [Cyber Security Certification Training – Skillogic](Certifications/Skillogic%20Cyber%20Security%20Certification%20Training%20certificate.pdf)
+- [Cybersecurity Internship Certificate – Skillogic](Certifications/Skillogic%20Internship%20Certificate.pdf)
 
 ## 📫 Connect With Me
 
