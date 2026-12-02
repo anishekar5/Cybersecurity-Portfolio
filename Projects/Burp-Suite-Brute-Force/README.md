@@ -31,3 +31,7 @@ Recommended protections include rate limiting, account lockout, CAPTCHA, multi-f
 Kali Linux, bWAPP (bee-box virtual machine), Burp Suite and Firefox.
 
 All testing was conducted in a controlled educational lab environment.
+
+## Project Report
+
+[View Full Project Report](Burp_Suite_Brute_Force_Project_Report.pdf)
