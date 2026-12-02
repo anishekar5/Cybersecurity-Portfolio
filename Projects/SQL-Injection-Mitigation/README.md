@@ -29,4 +29,4 @@ All testing was conducted in a controlled educational lab environment.
 
 ## Project Report
 
-[View Full SQL Injection Project Report](SQL-Injection-Project-Report.pdf)
+[View Full Project Report](SQL-Injection-Project-Report.pdf)
